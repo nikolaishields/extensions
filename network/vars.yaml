@@ -1,5 +1,5 @@
 # renovate: datasource=github-releases extractVersion=^v(?<version>.*)$ depName=tailscale/tailscale
-TAILSCALE_VERSION: 1.106.4
+TAILSCALE_VERSION: 1.106.6
 TAILSCALE_SHA256: 6bfa4ff98d97323bce5d6628b02263f6aa01ca9e956bcea1483ac8f68165a66b
 TAILSCALE_SHA512: 9ef705ea776bca46c0cb9a41f7b32330f9a83e3cabe03c42c2594970f7029b4fa54af11281199a464a28572e239efe56a5a51978b37bebfdad458dbcc7b95477
 # renovate: datasource=github-releases depName=lldpd/lldpd
@@ -21,11 +21,11 @@ ZEROTIER_VERSION: 1.16.2
 ZEROTIER_SHA256: 2c607f573c6e38815433af289d364a689a203b18b51125f06c4472014d0657f0
 ZEROTIER_SHA512: c955fe75930cdecb806b766aa3ae07f18dd2b4ee772d69f20375e043bdd3473d8e12fe530cfb8663f194fe63d5a66c545983be93b4c81b171fe4da930062ad7b
 # renovate: datasource=github-releases depName=fosrl/newt
-NEWT_VERSION: 1.22.1
+NEWT_VERSION: 1.22.2
 NEWT_SHA256: da899fbf2f9bb53e93958c3321d268e9e7cd07dfbedf0c72b27607d3bf59dccc
 NEWT_SHA512: e784ddcfb4ae34e6a2afd2d3524882419b6d0508e6cfd1d47f1dce8f18361dd5c09d350f1971364a7ecce3540df3d1b5d81e8b0016bda1b600cd3aedf49765da
 # renovate: datasource=github-releases extractVersion=^v(?<version>.*)$ depName=netbirdio/netbird
-NETBIRD_VERSION: 0.85.0
+NETBIRD_VERSION: 0.85.1
 NETBIRD_SHA256: 3ba36721ce69ccba261ee0b977eb75e75536328dbfdf2d58c1cc8b1ecc7575f9
 NETBIRD_SHA512: a15edd572bd2e72da5c070257fccc1a2a9fac6ac752ecad0af94cd2763c8a7db39cd9969ac1f6bca190b24c9bd49bd67f0c4a9d04ea168ea34d9147d856022ce
 # renovate: datasource=git-tags extractVersion=^v(?<version>.*)$ depName=https://gitlab.nic.cz/labs/bird.git
